@@ -15,7 +15,7 @@
 
       <div class="card-body">
         <p class="card-text">
-          <i>Owned By : <%= listing.owner.username %></i>
+          <i>Owned By : <%= listing.owner ?.username  || 'Unknown' %></i>
         </p>
         <p class="card-text">
           <b>Description : </b> <%= listing.description %>
@@ -81,7 +81,7 @@
       <% for(review of listing.reviews){ %>
       <div class="card col-5 ms-3 mb-3">
         <div class="card-body">
-          <h5 class="card-title">Tarun Jangra</h5>
+          <h5 class="card-title">Vaishnavi More</h5>
           <p class="card-text"><%= review.comment %></p>
           <p class="card-text"><%= review.rating %> <b>Stars</b></p>
           <form
